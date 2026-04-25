@@ -1,0 +1,44 @@
+[
+  {
+    "target": "Routing.md",
+    "operation_id": "readRouting",
+    "use_existing_file": false,
+    "source": "00_知识库路由.md",
+    "copied": true
+  },
+  {
+    "target": "PanoramaWorkflow.md",
+    "operation_id": "readPanoramaWorkflow",
+    "use_existing_file": false,
+    "source": "01_全景地图工作流总纲.md",
+    "copied": true
+  },
+  {
+    "target": "InterviewIntake.md",
+    "operation_id": "readInterviewIntake",
+    "use_existing_file": false,
+    "source": "02_低抵触访谈与五维采集.md",
+    "copied": true
+  },
+  {
+    "target": "ThreeBrainScoring.md",
+    "operation_id": "readThreeBrainScoring",
+    "use_existing_file": false,
+    "source": "03_三脑评分与SABCD卡点排序.md",
+    "copied": true
+  },
+  {
+    "target": "InitialPlanDraft.md",
+    "operation_id": "readInitialPlanDraft",
+    "use_existing_file": false,
+    "source": "04_初步方案与报告底稿.md",
+    "copied": true
+  },
+  {
+    "target": "ReviewHandoff.md",
+    "operation_id": "readReviewHandoff",
+    "use_existing_file": false,
+    "source": "05_补采人工复核与高风险转交.md",
+    "copied": true
+  }
+]
